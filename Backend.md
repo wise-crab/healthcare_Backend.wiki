@@ -5,6 +5,8 @@
 
 ![](https://luisparraplatzi.s3.amazonaws.com/Untitled+Diagram(1).jpg)
 
+![Propuesta base de datos](https://i.imgur.com/ArHrH4J.png)
+
 ### Dependencies
 * Jwt
 * Eslint
